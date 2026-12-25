@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin:0;
+            padding: 0;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: aqua;
+            color:black;
+        }
+        .navbar{
+            width:100%;
+            min-height: 70px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            background-color: black;
+        }
+        .title{
+            color:white;
+            font-size: clamp(20px,3vw,32px);
+            font-weight: bold;
+        }
+        .menu{
+            display: flex;
+            gap:25px;
+        }
+        .menu a{
+            color:white;
+            text-decoration: none;
+            font-size: 1rem,2rem,1,5rem,0,5rem;
+            
+        }
+        .text{
+            width:90%;
+            min-height: 70vh;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap:40px;
+        }
+        .program{
+            width:50%;
+        }
+        .program h1{
+            font-size: clamp(30px,5vw,60px);
+            margin-bottom: 20px;
+        }
+        .program p{
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        button{
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            
+            color:white;
+            font-size: 1rem;
+            cursor:pointer;
+        }
+        
+        .img{
+            width:50%;
+        }
+        .img img{
+            width:100%;
+            max-width: 100%;
+            height:auto;
+            display: block;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        .course{
+            width:90%;
+            margin:50px auto;
+        }
+        .course h2{
+            text-align: center;
+            font-size: clamp(25px,4vw,40px);
+            margin-bottom: 30px;
+        }
+        .courses{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap:25px;
+        }
+        .card{
+            background-color: white;
+            padding:20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .card h3{
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        .card p{
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        footer{
+            text-align: center;
+            padding:25px;
+            background-color: black;
+            color:white;
+        }
+        /*tablet*/
+        @media(max-width:900px){
+            .text{
+                flex-direction: column;
+                text-align: center;
+                padding: 50px 0;
+            }
+            .program{
+                width:80%;
+            }
+            .program img{
+                width:70%;
+            }
+            .courses{
+                grid-template-columns: repeat(2,1fr);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="title">MY WEBSITE</div>
+        <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            
+        </div>
+    </nav>
+    <section id="home" class="text">
+        <div  class="program">
+            <h1>LEARN PROGRAMMING</h1>
+            <p>Learn Python,Java and Web development from beginer to advance level</p>
+        </div>
+        <div class="img">
+            <img src="program.jpeg" alt="program">
+        </div>
+    </section>
+    <section id="courses" class="course">
+        <h2>OUR COURSES</h2>
+        <div class="courses">
+            <div class="card">
+                <h3>Python</h3>
+                <p>It is a programming language</p>
+                <button>
+                    <a href="#">learn more</a>
+                </button>
+            </div>
+            <div class="card">
+                <h3>Java</h3>
+                <p>It is a object-oriented language</p>
+                <button>
+                    <a href="#">learn more</a>
+                </button>
+            </div>
+            <div class="card">
+                <h3>Web development</h3>
+                <p>Learn html,css and javascript</p>
+                <button>
+                    <a href="#">learn more</a>
+                </button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        &copy;2026 mywebsite
+    </footer>
+</body>
+</html>
